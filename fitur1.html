@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Registrasi Pengunjung Museum</title>
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fdf3e7; /* warna krem polos */
+    margin: 0;
+    padding: 0;
+  }
+
+  .container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #fffbe8;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  }
+
+  h1 {
+    color: #6b3e1d;
+    text-align: center;
+    animation: fadeInDown 1s ease;
+  }
+
+  h2 {
+    color: #8b4513;
+    text-align: center;
+    margin-bottom: 20px;
+    animation: fadeIn 2s ease;
+  }
+
+  .message {
+    font-size: 18px;
+    color: #6b3e1d;
+    line-height: 1.6;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #fff3d6;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    animation: fadeIn 3s ease;
+  }
+
+  #qr {
+    text-align: center;
+    margin: 30px 0;
+    animation: bounce 2s infinite;
+  }
+
+  #qr img {
+    width: 250px;
+    height: 250px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+  }
+
+  #qr img:hover {
+    transform: scale(1.1);
+  }
+
+  a {
+    display: inline-block;
+    margin-top: 20px;
+    background: #f68b1e;
+    color: #fff;
+    padding: 14px 30px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    transition: all 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  }
+
+  a:hover {
+    background: #d96900;
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  }
+
+  @keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+  }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Selamat Datang di Museum Kota Bandung</h1>
+  <h2>Ayo Isi Form Registrasi Pengunjung</h2>
+
+  <div class="message">
+    Jelajahi sejarah dan budaya Kota Bandung melalui koleksi kami.<br>
+    Nikmati pameran menarik yang selalu diperbarui setiap bulan!<br>
+    Jangan lewatkan kesempatan untuk belajar sambil bersenang-senang !!
+  </div>
+
+  <div id="qr">
+    <img src="SSShhh.jpg" alt="QR Code Form">
+    <p>Scan QR untuk registrasi pengunjung</p>
+  </div>
+
+  <div style="text-align:center;">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfhsvOviH_XeeDunDUzYvVEGTKnr_kuUf4LQ1tNxLYRoOVGPw/viewform?usp=header" target="_blank">Klik untuk Registrasi</a>
+  </div>
+</div>
+
+</body>
+</html>

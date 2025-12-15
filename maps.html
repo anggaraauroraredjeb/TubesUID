@@ -1,0 +1,40 @@
+<section id="lokasi-rute" class="maps-section">
+    <div class="container">
+        <h2 class="section-title">Lokasi & Rute</h2>
+        <p class="section-desc">Temukan kami di jantung sejarah Kota Bandung, tepat di seberang Balai Kota.</p>
+        <link rel="stylesheet" href="maps.css">
+        <link rel="stylesheet" href="maps.js">
+
+        <div class="maps-wrapper">
+            <div class="map-frame-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.835777977457!2d107.6076899741065!3d-6.910230267632616!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e63a3d840047%3A0x62660d2b7e5108!2sMuseum%20Kota%20Bandung!5e0!3m2!1sid!2sid!4v1709220000000!5m2!1sid!2sid" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <div class="route-panel">
+                <div class="address-box">
+                    <h3>🏛️ Alamat Museum</h3>
+                    <p>Jl. Aceh No.47, Babakan Ciamis, Kec. Sumur Bandung, Kota Bandung, Jawa Barat 40117</p>
+                </div>
+
+                <div class="action-buttons">
+                    <button id="btnGetRoute" class="btn-route pulse-effect">
+                        📍 Rute dari Lokasi Saya
+                    </button>
+                    
+                    <a href="https://maps.app.goo.gl/TargetLinkMuseum" target="_blank" class="btn-google-maps">
+                        Buka di Google Maps
+                    </a>
+                </div>
+                <p id="location-status" class="status-text"></p>
+            </div>
+        </div>
+    </div>
+</section>

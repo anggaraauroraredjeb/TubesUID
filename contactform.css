@@ -1,0 +1,121 @@
+/* Reset dasar untuk font */
+.contact-section {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 60px 20px;
+    background-color: #ffffff;
+    color: #333;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Judul Section mirip gambar */
+.section-title {
+    font-size: 32px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    /* Garis vertikal oranye di sebelah kiri judul */
+    border-left: 6px solid #ff9800; 
+    padding-left: 20px;
+    line-height: 1;
+}
+
+.section-subtitle {
+    margin-bottom: 40px;
+    padding-left: 26px; /* Menyesuaikan padding judul */
+    color: #666;
+}
+
+/* Layout Grid 2 Kolom */
+.contact-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+/* Kolom Kiri: Info */
+.contact-info {
+    flex: 1;
+    min-width: 300px;
+    background-color: #f9f9f9;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.info-item {
+    margin-bottom: 25px;
+}
+
+.info-item h3 {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+    color: #ff9800; /* Warna aksen oranye */
+}
+
+.info-item p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Kolom Kanan: Form */
+.contact-form-container {
+    flex: 2;
+    min-width: 300px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box; /* Agar padding tidak merusak lebar */
+    transition: border-color 0.3s;
+    font-family: inherit;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    border-color: #ff9800;
+    outline: none;
+    box-shadow: 0 0 5px rgba(255, 152, 0, 0.2);
+}
+
+/* Tombol Submit */
+.btn-submit {
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background 0.3s;
+    width: 100%; /* Tombol lebar penuh di layar kecil */
+}
+
+.btn-submit:hover {
+    background-color: #e68900; /* Warna lebih gelap saat hover */
+}
+
+/* Responsif untuk HP */
+@media (min-width: 768px) {
+    .btn-submit {
+        width: auto; /* Tombol normal di layar besar */
+    }
+}
